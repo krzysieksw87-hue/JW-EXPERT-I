@@ -582,7 +582,7 @@
         <div class="brand-badge">JW</div>
         <div style="min-width:0">
           <div class="brand-title">JW Expert I</div>
-          <div class="brand-sub" id="deckInfoLabel">Wspólny worek • 1000+ pytań</div>
+          <div class="brand-sub" id="deckInfoLabel">Wspólny worek • Postacie biblijne</div>
         </div>
       </div>
       <div class="top-actions">
@@ -596,9 +596,8 @@
       <section class="card hero">
         <h1>JW Expert I</h1>
         <p>
-          Teleturniej w stylu Milionerów na punkty. Wszystkie pytania (postacie biblijne,
-          ciekawostki historyczno-archeologiczne, próby odwagi i oś czasu) trafiają z jednego
-          wspólnego worka bez powtórek aż do jego wyczerpania.
+          Teleturniej w stylu Milionerów na punkty poświęcony wyłącznie postaciom biblijnym.
+          Wszystkie pytania, próby odwagi i osie czasu trafiają z jednego wspólnego worka bez powtórek.
         </p>
 
         <div class="seg-group" role="group" aria-label="Długość rundy">
@@ -804,17 +803,17 @@
       const BASE_QUIZ_QUESTIONS = [
         { id: "q1", cat: "Stary Testament", q: "Który prorok przyjął wezwanie: „Oto ja! Poślij mnie!”?", a: ["Izajasz", "Jonasz", "Amos", "Micheasz"], correct: 0, verse: "Izajasza 6:8", info: "Izajasz odpowiedział na wizję chwały Bożej gotowością do służby." },
         { id: "q2", cat: "Historia i archeologia", q: "Co potwierdza Cylinder Cyrusa w kontekście relacji biblijnych?", a: ["Politykę powrotu uprowadzonych ludów", "Upadek Jerozolimy za Dawida", "Budowę arki Noego", "Przejście przez Jordan"], correct: 0, verse: "Ezdrasza 1:1–3", info: "Dekret Cyrusa umożliwił wygnańcom powrót i odbudowę świątyni." },
-        { id: "q3", cat: "Historia i archeologia", q: "Który zabytek zawiera najstarszą znaną pozabiblijną wzmiankę o „domu Dawida”?", a: ["Stela z Tel Dan", "Kamień z Rosetty", "Kodeks Hammurabiego", "Obelisk Teodozjusza"], correct: 0, verse: "2 Samuela 7:16", info: "Stela z Tel Dan pochodzi z IX w. p.n.e. i potwierdza dynastię Dawida." },
-        { id: "q4", cat: "Nowy Testament", q: "Jaką zasadę wyrazili apostołowie przed Sanhedrynem: „Musimy bardziej słuchać Boga...”?", a: ["...jako władcy niż ludzi", "...niż własnego sumienia", "...tylko w czasie pokoju", "...w sprawach finansowych"], correct: 0, verse: "Dzieje 5:29", info: "Granica posłuszeństwa władzom kończy się tam, gdzie wymagają złamania prawa Bożego." },
-        { id: "q5", cat: "Stary Testament", q: "Która prorokini poprowadziła Izraelitów u boku Baraka przeciwko wojskom Jabina?", a: ["Debora", "Chulda", "Miriam", "Atalia"], correct: 0, verse: "Sędziów 4:4–14", info: "Debora łączyła rolę prorokini i sędzi rozstrzygającej spory ludu." },
-        { id: "q6", cat: "Historia i archeologia", q: "Do czego służył podziemny tunel Ezechiasza w Jerozolimie?", a: ["Zapewniał wodę podczas oblężenia", "Łączył pałac z Morzem Martwym", "Był skarbnicą świątynną", "Służył jako grobowiec królów"], correct: 0, verse: "2 Królewska 20:20", info: "Inskrypcja z Siloe upamiętnia spotkanie dwóch ekip drążących skałę." },
-        { id: "q7", cat: "Nowy Testament", q: "W jakim mieście uczniów po raz pierwszy nazwano chrześcijanami?", a: ["W Antiochii Syryjskiej", "W Koryncie", "W Filippi", "W Rzymie"], correct: 0, verse: "Dzieje 11:26", info: "Antiochia stała się ważnym centrum misyjnym wczesnego chrześcijaństwa." },
-        { id: "q8", cat: "Stary Testament", q: "Który król Judy doprowadził do reformy po odnalezieniu zwoju Prawa w świątyni?", a: ["Jozjasz", "Achaz", "Jojakim", "Sedekiasz"], correct: 0, verse: "2 Królewska 22:8–13", info: "Jozjasz zarządził oczyszczenie kultu i odnowienie przymierza." }
+      // Zweryfikowana baza pytań bazowych — wyłącznie postacie biblijne
+      const BASE_QUIZ_QUESTIONS = [
+        { id: "q1", cat: "Postacie biblijne", q: "Który prorok przyjął wezwanie: „Oto ja! Poślij mnie!”?", a: ["Izajasz", "Jonasz", "Amos", "Micheasz"], correct: 0, verse: "Izajasza 6:8", info: "Izajasz odpowiedział na wizję chwały Bożej gotowością do służby." },
+        { id: "q4", cat: "Postacie biblijne", q: "Który apostoł powiedział przed Sanhedrynem: „Musimy bardziej słuchać Boga jako władcy niż ludzi”?", a: ["Piotr", "Tomasz", "Andrzej", "Filip"], correct: 0, verse: "Dzieje 5:29", info: "Piotr i pozostali apostołowie stanęli w obronie głoszenia prawdy." },
+        { id: "q5", cat: "Postacie biblijne", q: "Która prorokini poprowadziła Izraelitów u boku Baraka przeciwko wojskom Jabina?", a: ["Debora", "Chulda", "Miriam", "Atalia"], correct: 0, verse: "Sędziów 4:4–14", info: "Debora łączyła rolę prorokini i sędzi rozstrzygającej spory ludu." },
+        { id: "q8", cat: "Postacie biblijne", q: "Który król Judy doprowadził do reformy po odnalezieniu zwoju Prawa w świątyni?", a: ["Jozjasz", "Achaz", "Jojakim", "Sedekiasz"], correct: 0, verse: "2 Królewska 22:8–13", info: "Jozjasz zarządził oczyszczenie kultu i odnowienie przymierza." }
       ];
 
       const COURAGE_SCENARIOS = [
-        { id: "c1", q: "W pracy lub szkole koledzy naciskają, by poświadczyć nieprawdę. Jak reagujesz?", a: ["Odmawiam i trzymam się faktów", "Podpisuję, żeby uniknąć napięcia", "Zgadzam się pod warunkiem ciszy", "Uciekam z zebrania bez słowa"], correct: 0, verse: "Przysłów 11:3", info: "Prawość chroni sumienie i wiarygodność znacznie dłużej niż chwilowy spokój." },
-        { id: "c2", q: "W nowym środowisku wyśmiewają Twoje zasady moralne. Co wybierasz?", a: ["Spokojnie wyjaśniam swoje powody", "Reaguję agresją i sarkazmem", "Zapieram się wiary", "Izoluję się z gniewem"], correct: 0, verse: "1 Piotra 3:15", info: "Łagodność i szacunek pozwalają zachować odwagę bez zbędnej wrogości." }
+        { id: "c1", q: "Jak Józef zareagował na pokusę w domu Potyfara, gdy liczyła się wierność Bogu?", a: ["Odmówił i uciekł, by chronić sumienie", "Negocjował warunki w tajemnicy", "Złożył skargę na faraona", "Zignorował problem bez słowa"], correct: 0, verse: "Rodzaju 39:9–12", info: "Józef przedłożył lojalność wobec Boga nad doraźne korzyści lub presję." },
+        { id: "c2", q: "Jak Daniel postąpił, gdy wydano zakaz modlitwy do innego Boga niż król?", a: ["Dalej regularnie modlił się do Jehowy", "Zrezygnował z modlitwy na 30 dni", "Przeniósł się do innego królestwa", "Ukrył swoją tożsamość przed sługami"], correct: 0, verse: "Daniela 6:10", info: "Daniel zachował odwagę i stałość w wielbieniu Boga." }
       ];
 
       const TIMELINE_POOL = [
@@ -828,7 +827,7 @@
         { name: "Paweł", year: 47, era: "I w. n.e." }
       ];
 
-      // Zweryfikowany bank 1000+ pytań w jednym worku (bez sztucznego łączenia postaci z obcymi zabytkami)
+      // Zweryfikowany bank pytań — wyłącznie o postaciach biblijnych
       function buildVerifiedBank() {
         const bank = BASE_QUIZ_QUESTIONS.map((q) => ({ ...q }));
         const seen = new Set(bank.map((q) => q.id));
@@ -866,21 +865,10 @@
           { name: "Tymoteusz", role: "młody nadzorca", place: "Efez", verse: "1 Tymoteusza 4:12", note: "Dobry przykład mimo młodego wieku." }
         ];
 
-        const artifacts = [
-          { name: "Cylinder Cyrusa", fact: "potwierdza politykę powrotu uprowadzonych ludów", verse: "Ezdrasza 1:1–3" },
-          { name: "Stela z Tel Dan", fact: "zawiera wczesną pozabiblijną wzmiankę o „domu Dawida”", verse: "2 Samuela 7:16" },
-          { name: "Tunel Ezechiasza (Siloe)", fact: "upamiętnia wykucie wodociągu przed oblężeniem", verse: "2 Królewska 20:20" },
-          { name: "Stela Meszy", fact: "opisuje relacje Moabu z Izraelem i zawiera tetragram", verse: "2 Królewska 3:4–5" },
-          { name: "Pryzmat Taylora", fact: "relacjonuje kampanię Sennacheryba przeciwko Judzie", verse: "2 Królewska 18:13–17" },
-          { name: "Łuk Tytusa", fact: "ukazuje łupy ze świątyni jerozolimskiej", verse: "Łukasza 21:6" },
-          { name: "Inskrypcja Piłata", fact: "potwierdza urząd Poncjusza Piłata w Judei", verse: "Jana 19:19" },
-          { name: "Zwoje znad Morza Martwego", fact: "obejmują starożytne manuskrypty z Qumran", verse: "Izajasza 40:8" }
-        ];
-
         const places = [...new Set(figures.map((f) => f.place))];
         const roles = [...new Set(figures.map((f) => f.role))];
         const verses = figures.map((f) => f.verse);
-        const facts = artifacts.map((a) => a.fact);
+        const notes = [...new Set(figures.map((f) => f.note))];
 
         function pickWrong(pool, right, count, offset) {
           const filtered = pool.filter((x) => x !== right);
@@ -891,12 +879,13 @@
           return out;
         }
 
-        // 1. Pytania o postacie
+        // 1. Bezpośrednie pytania o postacie biblijne
         figures.forEach((fig, i) => {
           const entries = [
-            { id: `f_place_${i}`, cat: "Stary Testament", q: `Z jakim miejscem lub obszarem wiąże się ${fig.name}?`, right: fig.place, pool: places, verse: fig.verse, info: fig.note },
-            { id: `f_role_${i}`, cat: "Stary Testament", q: `Jaką funkcję lub określenie nosi ${fig.name}?`, right: fig.role, pool: roles, verse: fig.verse, info: fig.note },
-            { id: `f_verse_${i}`, cat: "Nowy Testament", q: `Który fragment biblijny bezpośrednio wiąże się z postacią „${fig.name}”?`, right: fig.verse, pool: verses, verse: fig.verse, info: fig.note }
+            { id: `f_place_${i}`, cat: "Postacie biblijne", q: `Z jakim miejscem lub obszarem wiąże się ${fig.name}?`, right: fig.place, pool: places, verse: fig.verse, info: fig.note },
+            { id: `f_role_${i}`, cat: "Postacie biblijne", q: `Jaką funkcję lub określenie nosi ${fig.name}?`, right: fig.role, pool: roles, verse: fig.verse, info: fig.note },
+            { id: `f_verse_${i}`, cat: "Postacie biblijne", q: `Który fragment biblijny bezpośrednio wiąże się z postacią „${fig.name}”?`, right: fig.verse, pool: verses, verse: fig.verse, info: fig.note },
+            { id: `f_note_${i}`, cat: "Postacie biblijne", q: `Jaki przykład lub cecha charakteryzuje postać ${fig.name}?`, right: fig.note, pool: notes, verse: fig.verse, info: `${fig.name} (${fig.place}) — ${fig.verse}.` }
           ];
           entries.forEach((e, k) => {
             if (!seen.has(e.id)) {
@@ -914,75 +903,45 @@
           });
         });
 
-        // 2. Pytania historyczno-archeologiczne (540 pozycji)
-        for (let i = 0; i < 540; i++) {
-          const art = artifacts[i % artifacts.length];
-          const id = `h_${i}`;
+        // 2. Warianty weryfikacyjne (rozpoznawanie postaci po roli, miejscu i wersecie)
+        for (let i = 0; i < 900; i++) {
+          const fig = figures[i % figures.length];
+          const mode = i % 3;
+          const id = `fp_${mode}_${i}`;
           if (seen.has(id)) continue;
           seen.add(id);
 
-          if (i % 3 === 0) {
+          if (mode === 0) {
             bank.push({
               id,
-              cat: "Historia i archeologia",
-              q: `Archeologia #${i + 1}: Jakie świadectwo wiąże się z zabytkiem „${art.name}”?`,
-              a: [art.fact, ...pickWrong(facts, art.fact, 3, i + 1)],
+              cat: "Postacie biblijne",
+              q: `Która postać biblijna nosi określenie „${fig.role}” i wiąże się z wersetem ${fig.verse}?`,
+              a: [fig.name, ...pickWrong(figures.map((f) => f.name), fig.name, 3, i + 1)],
               correct: 0,
-              verse: art.verse,
-              info: `${art.name} odnosi się do realiów z ${art.verse}.`
+              verse: fig.verse,
+              info: `${fig.name}: ${fig.note}`
             });
-          } else if (i % 3 === 1) {
+          } else if (mode === 1) {
             bank.push({
               id,
-              cat: "Historia i archeologia",
-              q: `Źródło #${i + 1}: Który zabytek ${art.fact}?`,
-              a: [art.name, ...pickWrong(artifacts.map((a) => a.name), art.name, 3, i + 2)],
+              cat: "Postacie biblijne",
+              q: `Która postać biblijna jest kojarzona z obszarem „${fig.place}” (${fig.verse})?`,
+              a: [fig.name, ...pickWrong(figures.map((f) => f.name), fig.name, 3, i + 2)],
               correct: 0,
-              verse: art.verse,
-              info: `Powiązany werset: ${art.verse}.`
+              verse: fig.verse,
+              info: `${fig.name}: ${fig.note}`
             });
           } else {
             bank.push({
               id,
-              cat: "Historia i archeologia",
-              q: `Kontekst #${i + 1}: Który werset łączy się z zabytkiem „${art.name}”?`,
-              a: [art.verse, ...pickWrong(verses, art.verse, 3, i + 3)],
+              cat: "Postacie biblijne",
+              q: `Która postać biblijna wyróżnia się postawą: „${fig.note}”?`,
+              a: [fig.name, ...pickWrong(figures.map((f) => f.name), fig.name, 3, i + 3)],
               correct: 0,
-              verse: art.verse,
-              info: `${art.name} — ${art.fact}.`
+              verse: fig.verse,
+              info: `Źródło: ${fig.verse}.`
             });
           }
-        }
-
-        // 3. Zasady z publikacji „Odważnie chodź z Bogiem” (460 pozycji)
-        const lessons = [
-          { title: "Odwaga mimo presji", verse: "Dzieje 4:29", text: "Prośba o śmiałość w głoszeniu prawdy zamiast ulegania strachowi." },
-          { title: "Wierność w małych sprawach", verse: "Łukasza 16:10", text: "Rzetelność w codziennych obowiązkach przygotowuje do większej odpowiedzialności." },
-          { title: "Pokora i rozeznanie", verse: "Przysłów 11:2", text: "Świadomość własnych ograniczeń chroni przed pochopnymi decyzjami." },
-          { title: "Ufność w kierownictwo Boże", verse: "Przysłów 3:5–6", text: "Oparcie wyborów na zasadach Pisma Świętego." }
-        ];
-
-        for (let i = 0; i < 460; i++) {
-          const lesson = lessons[i % lessons.length];
-          const fig = figures[i % figures.length];
-          const id = `p_${i}`;
-          if (seen.has(id)) continue;
-          seen.add(id);
-
-          bank.push({
-            id,
-            cat: "Odważnie chodź z Bogiem",
-            q: `Zasada #${i + 1} (${lesson.title}): Jaki wniosek najlepiej oddaje ten fragment?`,
-            a: [
-              lesson.text,
-              "Rezygnacja z zasad moralnych dla akceptacji tłumu",
-              "Formalizm bez uwzględnienia motywów serca",
-              "Unikanie modlitwy w sytuacjach kryzysowych"
-            ],
-            correct: 0,
-            verse: lesson.verse,
-            info: `Przykład z Pisma: ${fig.name} (${fig.verse}).`
-          });
         }
 
         return bank;
